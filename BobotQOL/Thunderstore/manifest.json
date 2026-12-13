@@ -1,0 +1,10 @@
+﻿{
+	"name": "Bobots_AV_Effect_Options",
+	"version_number": "3.1.1",
+	"website_url": "",
+	"description": "Enable or disable various items' AV effects. Updated for HC.",
+	"dependencies": 
+	[
+		"Rune580-Risk_Of_Options-2.8.1"
+	]
+}

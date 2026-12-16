@@ -11,7 +11,7 @@ public class BlinkEyeQOL
     
     public static void Init(ConfigFile config)
     {
-        enabled = config.Bind("Blink Eye & Translocator", "Enable Distance Helper", true, "Add an effect under the blink eye and translocator teleport indicator to help you gauge how far away you're about to teleport. (Default: True)");
+        enabled = config.Bind("Blink Eye & Translocator", "Enable Distance Helper", false, "!! Disables leaderboard submissions !!\nAdd an effect under the blink eye and translocator teleport indicator to help you gauge how far away you're about to teleport.");
         
         if (enabled.Value)
         {

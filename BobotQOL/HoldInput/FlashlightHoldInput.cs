@@ -12,8 +12,8 @@ public class FlashlightHoldInput
     
     public static void Init(ConfigFile config)
     {
-        enabled = config.Bind("Flashlight", "Enable Hold Input", true, "Makes the flashlight continue to charge up as if you where spamming the use input while the button is held. (Default: True)");
-        holdCooldown = config.Bind("Flashlight", "Hold Delay", 0.05f, "Delay between each pump ending and the next one starting (in seconds) when the use input is held. (Default: 0.05)");
+        enabled = config.Bind("Flashlight", "Enable Hold Input", false, "!! Disables leaderboard submissions !!\nMakes the flashlight continue to charge up as if you where spamming the use input while the button is held.");
+        holdCooldown = config.Bind("Flashlight", "Hold Delay", 0.18f, "Delay between each pump ending and the next one starting (in seconds) when the use input is held.");
         
         if (enabled.Value)
             Plugin.harmony.PatchAll(typeof(FlashlightHoldInput));
@@ -30,7 +30,7 @@ public class FlashlightHoldInput
             cooldown.item = __instance;
             if (!cooldownControllers.TryAdd(__instance, cooldown))
             {
-                Debug.LogError($"Failed to add {__instance} to cooldownControllers!");
+                Plugin.Logger.LogError($"Failed to add {__instance} to cooldownControllers!");
             }
         }
     }

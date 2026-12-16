@@ -10,7 +10,7 @@ public class InventoryCapacityDisplay
     
     public static void Init(ConfigFile config)
     {
-        enabled = config.Bind("Inventory", "Capacity Display", true, "Displays how much weight you're carrying and how much you can carry before being affected by encumbrance. (Default: True)");
+        enabled = config.Bind("Inventory", "Capacity Display", true, "Displays how much weight you're carrying and how much you can carry before being affected by encumbrance.");
         
         if (enabled.Value)
             Plugin.harmony.PatchAll(typeof(InventoryCapacityDisplay));

@@ -11,8 +11,8 @@ public class FOVLimiter
     
     public static void Init(ConfigFile config)
     {
-        enabled = config.Bind("FOV", "Enable FOV Limit", true, "Allows you to limit how high your fov can go. (Default: True)");
-        maxFov = config.Bind("FOV", "FOV Change Limit", 20f, "FOV limit for the FOV limiter to limit your FOV. (This limit is applied as <YourFovSetting> + <Limit>) (Default: 20)");
+        enabled = config.Bind("FOV", "Enable FOV Limit", true, "Allows you to limit how high your fov can go.");
+        maxFov = config.Bind("FOV", "FOV Change Limit", 20f, "FOV limit for the FOV limiter to limit your FOV. (This limit is applied as <YourFovSetting> + <Limit>)");
         
         if (enabled.Value)
             Plugin.harmony.PatchAll(typeof(FOVLimiter));

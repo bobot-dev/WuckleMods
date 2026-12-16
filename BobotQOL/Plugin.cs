@@ -6,11 +6,12 @@ using BobotQOL.BlinkEye;
 using BobotQOL.FOV;
 using BobotQOL.HoldInput;
 using BobotQOL.InventoryCapacity;
+using BobotQOL.Photosensitivity;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 namespace BobotQOL;
 
+[HarmonyPatch]
 [BepInPlugin(MyPluginInfo.PLUGIN_GUID, MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
 public class Plugin : BaseUnityPlugin
 {
@@ -20,7 +21,7 @@ public class Plugin : BaseUnityPlugin
     public static Harmony harmony;
     
 
-    private void Awake()
+    void Awake()
     {
         Logger = base.Logger;
         
@@ -33,16 +34,23 @@ public class Plugin : BaseUnityPlugin
         PumpHoldInput.Init(Config);
         InventoryCapacityDisplay.Init(Config);
         FOVLimiter.Init(Config);
+        GrenadeFlash.Init(Config);
+        MuzzleFlashes.Init(Config);
         
-        SceneManager.sceneLoaded += OnSceneLoad;
+        harmony.PatchAll(typeof(Plugin));
+        
         Logger.LogMessage($"Plugin {MyPluginInfo.PLUGIN_NAME} has loaded!");
     }
-    private void OnSceneLoad(Scene scene, LoadSceneMode mode)
+
+    [HarmonyPatch("M_Gamemode+<>c__DisplayClass79_0, Assembly-CSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null", "<Finish>g__SubmitToLeaderboards|1"), HarmonyPrefix]
+    public static bool SubmitToLeaderboardsPatch()
     {
-        if (scene.name != "Game-Main") //If the scene isnt Game-Main (where normal gameplay takes place, aside from Playground and Tutorial and Menu and some others)
+        if (PumpHoldInput.enabled.Value || FlashlightHoldInput.enabled.Value || BlinkEyeQOL.enabled.Value)
         {
-            return;
+            Logger.LogError("a cooldown value is too low! cheats enabled");
+            return false;
         }
-        CommandConsole.hasCheated = true;
+        
+        return true;
     }
 }

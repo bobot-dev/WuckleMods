@@ -13,7 +13,7 @@ public static class FoodItems
 
     public static void Init(ConfigFile config)
     {
-        disableFoodEatingSound = config.Bind("Misophonia", "Disable Item Eating Sounds", true, $"Disables the sounds that play when you eat/drink an item.");
+        disableFoodEatingSound = config.Bind("Misophonia", "Disable Item Eating Sounds", false, $"Disables the sounds that play when you eat/drink an item.");
         
         if (disableFoodEatingSound.Value)
             Plugin.harmony.PatchAll(typeof(FoodItems));

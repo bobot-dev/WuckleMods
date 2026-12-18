@@ -12,9 +12,9 @@ This mod adds a bunch of little qol/accessibility features each of which can be 
 - Handgun Muzzle Flash Toggle
 - Grenade Warning Flash Toggle
 - Grenade Red Flashing Light Toggle
-- Consumptive Reflex Eating Sounds Toggle
-- Item Consumption Sounds Toggle
-- Woolly Hopper Eating Sounds Toggle
+- (Off By Default) Consumptive Reflex Eating Sounds Toggle
+- (Off By Default) Item Consumption Sounds Toggle
+- (Off By Default) Woolly Hopper Eating Sounds Toggle
 
 
 ### Blink Eye/Translocator Distance Helper

@@ -13,7 +13,7 @@ public class WoollyHopper
     
     public static void Init(ConfigFile config)
     {
-        disableEatSound = config.Bind("Misophonia", "Disable Woolly Hopper Eating Sounds", true, "Disables the sound that plays when a Woolly Hopper eats an item.");
+        disableEatSound = config.Bind("Misophonia", "Disable Woolly Hopper Eating Sounds", false, "Disables the sound that plays when a Woolly Hopper eats an item.");
         
         Plugin.harmony.PatchAll(typeof(WoollyHopper));
     }

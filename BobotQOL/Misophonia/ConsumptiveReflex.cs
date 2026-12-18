@@ -12,7 +12,7 @@ public class ConsumptiveReflex
 
     public static void Init(ConfigFile config)
     {
-        disableEatSound = config.Bind("Misophonia", "Disable Consumptive Reflex Eating Sounds", true, "Disables the sounds that play when Consumptive Reflex consumes an item.");
+        disableEatSound = config.Bind("Misophonia", "Disable Consumptive Reflex Eating Sounds", false, "Disables the sounds that play when Consumptive Reflex consumes an item.");
         
         if (disableEatSound.Value)
             Plugin.harmony.PatchAll(typeof(ConsumptiveReflex));

@@ -17,9 +17,13 @@ using UnityEngine.SceneManagement;
 namespace BobotQOL;
 
 [HarmonyPatch]
-[BepInPlugin(MyPluginInfo.PLUGIN_GUID, MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
+[BepInPlugin(PLUGIN_GUID, PLUGIN_NAME, PLUGIN_VERSION)]
 public class Plugin : BaseUnityPlugin
 {
+    public const string PLUGIN_GUID = "BobotQOL";
+    public const string PLUGIN_NAME = "Bobots Qol and Accessibility Tweaks";
+    public const string PLUGIN_VERSION = "1.1.1";
+    
     public static new ManualLogSource Logger;
 
     public static AssetBundle assetBundle;
@@ -32,7 +36,7 @@ public class Plugin : BaseUnityPlugin
         
         assetBundle = AssetBundle.LoadFromFile(Path.Combine(Path.GetDirectoryName(Info.Location), "bobotqol"));
         
-        harmony = new Harmony(MyPluginInfo.PLUGIN_GUID);
+        harmony = new Harmony(PLUGIN_GUID);
 
         BlinkEyeQOL.Init(Config);
         FlashlightHoldInput.Init(Config);
@@ -50,7 +54,7 @@ public class Plugin : BaseUnityPlugin
         
         SceneManager.sceneLoaded += OnSceneLoad;
         
-        Logger.LogMessage($"Plugin {MyPluginInfo.PLUGIN_NAME} has loaded!");
+        Logger.LogMessage($"Plugin {PLUGIN_NAME} has loaded!");
     }
     
    void OnSceneLoad(Scene scene, LoadSceneMode mode)

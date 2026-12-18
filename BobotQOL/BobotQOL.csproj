@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<TargetFramework>netstandard2.1</TargetFramework>
-		<Product>Bobots QOL</Product>
+		<Product>Bobots Qol and Accessibility Tweaks</Product>
 		<Version>1.0.0</Version>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<LangVersion>latest</LangVersion>
@@ -12,6 +12,7 @@
 			https://nuget.samboy.dev/v3/index.json
 		</RestoreAdditionalProjectSources>
 		<PublicizerRuntimeStrategies>Unsafe</PublicizerRuntimeStrategies>
+		<AssemblyVersion>1.1.0</AssemblyVersion>
 	</PropertyGroup>
 
 	<Target Name="ClearReferenceCopyLocalPaths" AfterTargets="ResolveAssemblyReferences">
@@ -37,12 +38,16 @@
 
 	<ItemGroup>
 		<Reference Include="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\Unity*.dll" Exclude="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\*Module*.dll" />
-		<Reference Include="..\lib\Assembly-CSharp.dll">
+		<Reference Include="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\Assembly-CSharp.dll">
 		  <Private>False</Private>
 		</Reference>
 		<Reference Include="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\ALINE.dll">
 		  <Private>False</Private>
 		</Reference>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Publicize Include="Assembly-CSharp" />
 	</ItemGroup>
 
 	<Target Name="PostBuild" AfterTargets="PostBuildEvent">

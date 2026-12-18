@@ -2,9 +2,23 @@
 
 ## Bobot's Qol and Accessibility Tweaks
 
+This mod adds a bunch of little qol/accessibility features each of which can be toggled on or off :)
+
+- (Off By Default) Configurable hold input support for the Pulse Pump and Flashlight **(Disables Scoreboard Submission)**
+- (Off By Default) Blink Eye/Translocator Distance Helper **(Disables Scoreboard Submission)**
+- Inventory Capacity Display
+- FOV Change Limiter
+- Machinegun Muzzle Flash Toggle
+- Handgun Muzzle Flash Toggle
+- Grenade Warning Flash Toggle
+- Grenade Red Flashing Light Toggle
+- Consumptive Reflex Eating Sounds Toggle
+- Item Consumption Sounds Toggle
+- Woolly Hopper Eating Sounds Toggle
 
 
-- Configurable 
-- Blink Eye/Translocator distance helper
+### Blink Eye/Translocator Distance Helper
+![Translocator Distance Helper](https://github.com/bobot-dev/WuckleMods/blob/main/BobotQOL/Images/BlinkEyeDistanceHelper.png?raw=true)
 
-![](https://github.com/bobot-dev/SimplifiedBuffIcons/blob/main/Icons/bdAttackSpeedPerNearbyAllyOrEnemyBuff.png?raw=true)
+### Inventory Capacity Display
+![Inventory Capacity Display](https://github.com/bobot-dev/WuckleMods/blob/main/BobotQOL/Images/InventoryCapacityDisplay.png?raw=true)

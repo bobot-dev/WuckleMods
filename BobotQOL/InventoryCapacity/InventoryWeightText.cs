@@ -26,10 +26,16 @@ public class InventoryWeightText : MonoBehaviour
 
         var colour = inventory.bagHandler.backgroundCircle.color;
         
-        string weightString = weight.ToString(CultureInfo.InvariantCulture).PadLeft(3, '0');
-        string capacityString = capacity.ToString(CultureInfo.InvariantCulture).PadLeft(3, '0');
+        string weightString = weight.ToString(CultureInfo.InvariantCulture);
+        string capacityString = capacity.ToString(CultureInfo.InvariantCulture);
+        
+        var padding = Mathf.Max(weightString.Length, capacityString.Length, 0);
+        string gap = new(' ', Mathf.Max(4 - padding, 0));
+        
+        weightString = weightString.PadLeft(padding, '0');
+        capacityString = capacityString.PadLeft(padding, '0');
 
-        textMeshPro.text = $"<sprite name=\"controller/mouse/left_button\"> - LEFT HAND  [<color=#{ColorUtility.ToHtmlStringRGB(colour)}>{weightString} / {capacityString}</color>]  RIGHT HAND - <sprite name=\"controller/mouse/right_button\">";
+        textMeshPro.text = $"<sprite name=\"controller/mouse/left_button\"> - LEFT HAND{gap}[<color=#{ColorUtility.ToHtmlStringRGB(colour)}>{weightString} / {capacityString}</color>]{gap}RIGHT HAND - <sprite name=\"controller/mouse/right_button\">";
 
         lastWeight = weight;
         lastCapacity = capacity;

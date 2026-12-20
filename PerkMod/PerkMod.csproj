@@ -1,0 +1,54 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>netstandard2.1</TargetFramework>
+		<Product>Bobots QOL</Product>
+		<Version>1.0.0</Version>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<LangVersion>latest</LangVersion>
+		<RestoreAdditionalProjectSources>
+			https://api.nuget.org/v3/index.json;
+			https://nuget.bepinex.dev/v3/index.json;
+			https://nuget.samboy.dev/v3/index.json
+		</RestoreAdditionalProjectSources>
+		<PublicizerRuntimeStrategies>Unsafe</PublicizerRuntimeStrategies>
+		<AssemblyName>BobotsPerkMod</AssemblyName>
+		<RootNamespace>BobotsPerkMod</RootNamespace>
+	</PropertyGroup>
+
+	<Target Name="ClearReferenceCopyLocalPaths" AfterTargets="ResolveAssemblyReferences">
+		<ItemGroup>
+			<ReferenceCopyLocalPaths Remove="@(ReferenceCopyLocalPaths)" />
+		</ItemGroup>
+	</Target>
+
+	<ItemGroup>
+		<PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
+		<PackageReference Include="BepInEx.Core" Version="5.4.21" />
+		<PackageReference Include="Krafs.Publicizer" Version="2.3.0">
+		  <PrivateAssets>all</PrivateAssets>
+		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="UnityEngine.Modules" Version="6000.3.30" IncludeAssets="compile" />
+	</ItemGroup>
+
+	<ItemGroup Condition="'$(TargetFramework.TrimEnd(`0123456789`))' == 'net'">
+		<PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.2" PrivateAssets="all" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Reference Include="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\Unity*.dll" Exclude="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\*Module*.dll" />
+		<Reference Include="..\lib\Assembly-CSharp.dll">
+		  <Private>False</Private>
+		</Reference>
+		<Reference Include="D:\SteamLibrary\steamapps\common\White Knuckle\White Knuckle_Data\Managed\ALINE.dll">
+		  <Private>False</Private>
+		</Reference>
+	</ItemGroup>
+
+	<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+	  <Exec Command="copy /y &quot;$(TargetPath)&quot; &quot;C:\Users\user\AppData\Roaming\com.kesomannen.gale\white-knuckle\profiles\Default\BepInEx\plugins\BobotsPerkMod&quot;&#xA;copy /y &quot;$(TargetPath)&quot; &quot;D:\Unity Projects\Wuckle\Rift\Assets\Plugins\Mods&quot;&#xA;copy /y &quot;D:\Unity Projects\Wuckle\Rift\Assets\AssetBundles\bobot-perkmod&quot; &quot;C:\Users\user\AppData\Roaming\com.kesomannen.gale\white-knuckle\profiles\Default\BepInEx\plugins\BobotsPerkMod&quot;&#xA;copy /y &quot;$(TargetPath)&quot; &quot;$(ProjectDir)Thunderstore\plugins&quot;&#xA;copy /y &quot;D:\Unity Projects\Wuckle\Rift\Assets\AssetBundles\bobot-perkmod&quot; &quot;$(ProjectDir)Thunderstore\plugins&quot;" />
+	</Target>
+
+
+</Project>

@@ -1,0 +1,10 @@
+﻿{
+	"name": "Bobots_QOL",
+	"version_number": "1.0.0",
+	"website_url": "",
+	"description": "Collection of small qol changes.",
+	"dependencies": 
+	[
+		BepInEx-BepInExPack-5.4.2305
+	]
+}

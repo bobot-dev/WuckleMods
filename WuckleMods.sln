@@ -5,6 +5,8 @@ VisualStudioVersion = 17.7.34003.232
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BobotQOL", "BobotQOL\BobotQOL.csproj", "{3E5EF5A5-DD57-45D6-82E8-43418431185F}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PerkMod", "PerkMod\PerkMod.csproj", "{7A3B3958-4716-472D-B5D4-C84D55B6FDA0}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{3E5EF5A5-DD57-45D6-82E8-43418431185F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{3E5EF5A5-DD57-45D6-82E8-43418431185F}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{3E5EF5A5-DD57-45D6-82E8-43418431185F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7A3B3958-4716-472D-B5D4-C84D55B6FDA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A3B3958-4716-472D-B5D4-C84D55B6FDA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A3B3958-4716-472D-B5D4-C84D55B6FDA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A3B3958-4716-472D-B5D4-C84D55B6FDA0}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

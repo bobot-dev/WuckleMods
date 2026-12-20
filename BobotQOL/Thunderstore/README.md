@@ -15,6 +15,8 @@ This mod adds a bunch of little qol/accessibility features each of which can be 
 - (Off By Default) Consumptive Reflex Eating Sounds Toggle
 - (Off By Default) Item Consumption Sounds Toggle
 - (Off By Default) Woolly Hopper Eating Sounds Toggle
+- (Off By Default) Double Tap to Pocket Toggle
+- (Off By Default) Double Tap to Drop Toggle
 
 
 ### Blink Eye/Translocator Distance Helper

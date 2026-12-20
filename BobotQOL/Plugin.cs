@@ -6,6 +6,7 @@ using System.IO;
 using System.Linq;
 using BobotQOL.AmmoPouches;
 using BobotQOL.BlinkEye;
+using BobotQOL.DoubleTapBinds;
 using BobotQOL.FOV;
 using BobotQOL.HoldInput;
 using BobotQOL.InventoryCapacity;
@@ -22,7 +23,7 @@ public class Plugin : BaseUnityPlugin
 {
     public const string PLUGIN_GUID = "BobotQOL";
     public const string PLUGIN_NAME = "Bobots Qol and Accessibility Tweaks";
-    public const string PLUGIN_VERSION = "1.1.1";
+    public const string PLUGIN_VERSION = "1.2.1";
     
     public static new ManualLogSource Logger;
 
@@ -48,6 +49,7 @@ public class Plugin : BaseUnityPlugin
         WoollyHopper.Init(Config);
         FoodItems.Init(Config);
         ConsumptiveReflex.Init(Config);
+        DropAndStash.Init(Config);
         //AmmoSpiraclesPouches.Init(Config);
         
         //harmony.PatchAll(typeof(Plugin));

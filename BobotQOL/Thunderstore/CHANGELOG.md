@@ -1,3 +1,11 @@
+**1.2.1**
+- Renamed Pulse Pump/Hold Delay > Pulse Pump/Pulse Pump Hold Delay
+- Renamed Flashlight/Hold Delay > Flashlight/Flashlight Hold Delay
+
+**1.2.0**
+- Added Double Tap to Pocket setting
+- Added Double Tap to Drop setting
+
 **1.1.1**
 - Fixed Misophonia toggles being on by default
 

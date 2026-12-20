@@ -13,7 +13,7 @@ public class PumpHoldInput
     public static void Init(ConfigFile config)
     {
         enabled = config.Bind("Pulse Pump", "Enable Hold Input", false, "!! Disables leaderboard submissions !!\nMakes the pulse pump continue to charge up as if you where spamming the use input while the button is held.");
-        holdCooldown = config.Bind("Pulse Pump", "Hold Delay", 0.25f, "Delay between each pump ending and the next one starting (in seconds) when the use input is held.");
+        holdCooldown = config.Bind("Pulse Pump", "Pulse Pump Hold Delay", 0.25f, "Delay between each pump ending and the next one starting (in seconds) when the use input is held.");
         
         if (enabled.Value)
             Plugin.harmony.PatchAll(typeof(PumpHoldInput));

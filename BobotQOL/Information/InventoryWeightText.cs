@@ -1,10 +1,8 @@
-using System;
 using System.Globalization;
 using TMPro;
 using UnityEngine;
-using UnityEngine.Serialization;
 
-namespace BobotQOL;
+namespace BobotQOL.Information;
 
 public class InventoryWeightText : MonoBehaviour
 {

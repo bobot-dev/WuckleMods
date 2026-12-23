@@ -1,16 +1,15 @@
-﻿using System;
-using BepInEx;
+﻿using BepInEx;
 using BepInEx.Logging;
 using HarmonyLib;
 using System.IO;
 using System.Linq;
 using BobotQOL.AmmoPouches;
+using BobotQOL.Audio;
+using BobotQOL.Audio.Misophonia;
 using BobotQOL.BlinkEye;
-using BobotQOL.DoubleTapBinds;
 using BobotQOL.FOV;
-using BobotQOL.HoldInput;
-using BobotQOL.InventoryCapacity;
-using BobotQOL.Misophonia;
+using BobotQOL.Information;
+using BobotQOL.InputStuff;
 using BobotQOL.Photosensitivity;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -23,7 +22,7 @@ public class Plugin : BaseUnityPlugin
 {
     public const string PLUGIN_GUID = "BobotQOL";
     public const string PLUGIN_NAME = "Bobots Qol and Accessibility Tweaks";
-    public const string PLUGIN_VERSION = "1.2.1";
+    public const string PLUGIN_VERSION = "1.3.0";
     
     public static new ManualLogSource Logger;
 
@@ -46,10 +45,13 @@ public class Plugin : BaseUnityPlugin
         FOVLimiter.Init(Config);
         GrenadeFlash.Init(Config);
         MuzzleFlashes.Init(Config);
-        WoollyHopper.Init(Config);
+        Denizens.Init(Config);
         FoodItems.Init(Config);
         ConsumptiveReflex.Init(Config);
         DropAndStash.Init(Config);
+        AccurateStaminaDisplay.Init(Config);
+        TinnitusSounds.Init(Config);
+        InjuriesSounds.Init(Config);
         //AmmoSpiraclesPouches.Init(Config);
         
         //harmony.PatchAll(typeof(Plugin));
@@ -61,7 +63,7 @@ public class Plugin : BaseUnityPlugin
     
    void OnSceneLoad(Scene scene, LoadSceneMode mode)
    {
-       if (PumpHoldInput.enabled.Value || FlashlightHoldInput.enabled.Value || BlinkEyeQOL.enabled.Value) 
+       if (PumpHoldInput.enabled.Value || FlashlightHoldInput.enabled.Value || BlinkEyeQOL.enabled.Value || AccurateStaminaDisplay.enabled.Value) 
            CL_Leaderboard.WK_Leaderboard_Core.disableLeaderboards = true;
    }
 

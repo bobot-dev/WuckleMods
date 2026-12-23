@@ -5,7 +5,7 @@ using Mono.Cecil.Cil;
 using MonoMod.Cil;
 using UnityEngine;
 
-namespace BobotQOL.Misophonia;
+namespace BobotQOL.Audio.Misophonia;
 
 public static class FoodItems
 {

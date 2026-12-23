@@ -4,7 +4,7 @@ using HarmonyLib;
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
 
-namespace BobotQOL.Misophonia;
+namespace BobotQOL.Audio.Misophonia;
 
 public class ConsumptiveReflex
 {

@@ -1,8 +1,7 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace BobotQOL.HoldInput;
+namespace BobotQOL.InputStuff;
 
 public class HoldInputCooldown : MonoBehaviour
 {

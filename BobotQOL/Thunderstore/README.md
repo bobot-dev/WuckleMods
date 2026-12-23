@@ -6,6 +6,7 @@ This mod adds a bunch of little qol/accessibility features each of which can be 
 
 - (Off By Default) Configurable hold input support for the Pulse Pump and Flashlight **(Disables Scoreboard Submission)**
 - (Off By Default) Blink Eye/Translocator Distance Helper **(Disables Scoreboard Submission)**
+- (Off By Default) Accurate Hand Stamina **(Disables Scoreboard Submission)**
 - Inventory Capacity Display
 - FOV Change Limiter
 - Machinegun Muzzle Flash Toggle
@@ -15,8 +16,11 @@ This mod adds a bunch of little qol/accessibility features each of which can be 
 - (Off By Default) Consumptive Reflex Eating Sounds Toggle
 - (Off By Default) Item Consumption Sounds Toggle
 - (Off By Default) Woolly Hopper Eating Sounds Toggle
+- (Off By Default) Barnacle Hook Eating Sounds Toggle
 - (Off By Default) Double Tap to Pocket Toggle
 - (Off By Default) Double Tap to Drop Toggle
+- (Off By Default) Tinnitus Sounds Toggle
+- (Off By Default) Broken Leg Sounds Toggle
 
 
 ### Blink Eye/Translocator Distance Helper

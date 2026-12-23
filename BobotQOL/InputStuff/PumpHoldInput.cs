@@ -1,9 +1,8 @@
 using BepInEx.Configuration;
 using HarmonyLib;
-using UnityEngine;
-using static BobotQOL.HoldInput.HoldInputCooldown;
+using static BobotQOL.InputStuff.HoldInputCooldown;
 
-namespace BobotQOL.HoldInput;
+namespace BobotQOL.InputStuff;
 
 public class PumpHoldInput
 {

@@ -4,10 +4,9 @@ using BepInEx.Configuration;
 using HarmonyLib;
 using Mono.Cecil.Cil;
 using MonoMod.Cil;
-using TMPro;
 using UnityEngine;
 
-namespace BobotQOL.DoubleTapBinds;
+namespace BobotQOL.InputStuff;
 
 public class DropAndStash
 {

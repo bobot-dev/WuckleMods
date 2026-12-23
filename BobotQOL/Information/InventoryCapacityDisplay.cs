@@ -2,7 +2,7 @@ using BepInEx.Configuration;
 using HarmonyLib;
 using TMPro;
 
-namespace BobotQOL.InventoryCapacity;
+namespace BobotQOL.Information;
 
 public class InventoryCapacityDisplay
 {

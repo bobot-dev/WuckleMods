@@ -1,3 +1,9 @@
+**1.3.0**
+- Added Accurate Hand Stamina setting
+- Added Disable Barnacle Hook Eating Sounds setting
+- Added Disable Tinnitus Sounds setting
+- Added Disable Broken Leg Walk Sounds setting
+
 **1.2.1**
 - Renamed Pulse Pump/Hold Delay > Pulse Pump/Pulse Pump Hold Delay
 - Renamed Flashlight/Hold Delay > Flashlight/Flashlight Hold Delay
